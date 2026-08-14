@@ -1,0 +1,17 @@
+# Public portfolio files only.
+# Everything below is retained locally but excluded from GitHub.
+/Archive/
+/evidence/
+/reference-material/
+/workbench/
+/.venv/
+
+# Publish only the verified final report formats.
+/*.docx
+/*.pdf
+!The Final Report- Anurag Paudel.docx
+!Analysis of Breach- The Final Report- Anurag Paudel.pdf
+
+# Preserve the public repository documentation.
+!README.md
+!.gitignore
