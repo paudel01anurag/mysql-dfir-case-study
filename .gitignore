@@ -6,10 +6,9 @@
 /workbench/
 /.venv/
 
-# Publish only the verified final report formats.
+# Publish only the verified final report PDF.
 /*.docx
 /*.pdf
-!The Final Report- Anurag Paudel.docx
 !Analysis of Breach- The Final Report- Anurag Paudel.pdf
 
 # Preserve the public repository documentation.

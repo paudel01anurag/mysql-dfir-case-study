@@ -4,7 +4,7 @@
 **Environment:** Controlled Windows VM and MySQL lab  
 **Focus:** Detection, investigation, containment, recovery, and lessons learned
 
-[Read the final incident report (PDF)](Analysis%20of%20Breach-%20The%20Final%20Report-%20Anurag%20Paudel.pdf) | [Download the editable DOCX](The%20Final%20Report-%20Anurag%20Paudel.docx)
+[Read the final incident report (PDF)](Analysis%20of%20Breach-%20The%20Final%20Report-%20Anurag%20Paudel.pdf)
 
 ## Project Overview
 
@@ -65,7 +65,6 @@ The final report separates confirmed facts from suspicious leads and evidence ga
 ## Repository Contents
 
 - `Analysis of Breach- The Final Report- Anurag Paudel.pdf` - final portfolio report
-- `The Final Report- Anurag Paudel.docx` - editable report source
 - `README.md` - project overview and technical scope
 - `.gitignore` - prevents raw logs, MDE packages, screenshots, and working artifacts from being published
 
